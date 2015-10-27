@@ -10,3 +10,5 @@ http://www.kaappine.fi/tutorials/fundamental-frequencies-and-detecting-notes/
 http://www.kaappine.fi/category/tutorials/
 http://www.kaappine.fi/tutorials/into-the-spectral-world/
 http://www.kaappine.fi/tutorials/using-microphone-input-in-unity3d/
+
+http://www.badlogicgames.com/wordpress/?cat=18&paged=3
